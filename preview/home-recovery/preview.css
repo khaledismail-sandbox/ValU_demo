@@ -1,0 +1,4 @@
+.previewHeader{display:flex;align-items:center;justify-content:space-between;height:45px}
+.previewHeader img{width:92px}
+.previewHeader button{font-size:13px;color:#85401c}
+.previewHistory{padding-top:10px}
